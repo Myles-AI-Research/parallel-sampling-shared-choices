@@ -6,7 +6,7 @@ A decoder can choose a style once and use it everywhere. What happens when it fa
 
 [Wen et al.](https://arxiv.org/pdf/2608.25505v2) analyze independent batches. [Ahmed et al.](https://arxiv.org/pdf/2607.27529v1) give the posterior decomposition for mixtures and a parity lower bound. [Huang et al.](https://sia.mit.edu/dev_site/wp-content/uploads/2020/11/2020-huang-xu-zheng-wornell-isit.pdf) develop a local common-information objective. We bound a finite menu across adaptive rounds, solve the leading weak-correlation tradeoff including the transition curve, and derive a sharp fixed-grid law for local overlap. The count is support size. It does not imply an equivalent parameter count or a speedup. The small text comparisons favor a simple chain on likelihood.
 
-Version 1.1 puts the same results in the JMLR preprint layout. The section and theorem numbers, assumptions, proofs, data and Lean scope are unchanged. Readers can follow linked citations and check both tables against the original training records. This independent preprint carries no claim of journal submission or acceptance. The [original edition](https://github.com/Myles-Li/parallel-sampling-shared-choices/tree/v1.0) remains available.
+Version 1.1 puts the same results in the JMLR preprint layout. The section and theorem numbers, assumptions, proofs, data and Lean scope are unchanged. Readers can follow linked citations and check both tables against the original training records. This independent preprint carries no claim of journal submission or acceptance. The [original edition](https://github.com/Myles-AI-Research/parallel-sampling-shared-choices/tree/v1.0) remains available.
 
 ## Try it
 
@@ -83,7 +83,7 @@ python -B check_pdf.py
 python -B build.py --cached
 ```
 
-The included [figure](frontier.pdf) is ready to use. To regenerate it with embedded fonts, run `python -B figure.py` with ReportLab 4.4.9. The original [Typst source](paper.typ) is retained for comparison. Its exact historical inputs and instructions are in [v1.0](https://github.com/Myles-Li/parallel-sampling-shared-choices/tree/v1.0).
+The included [figure](frontier.pdf) is ready to use. To regenerate it with embedded fonts, run `python -B figure.py` with ReportLab 4.4.9. The original [Typst source](paper.typ) is retained for comparison. Its exact historical inputs and instructions are in [v1.0](https://github.com/Myles-AI-Research/parallel-sampling-shared-choices/tree/v1.0).
 
 ## Scope and licenses
 
@@ -92,6 +92,6 @@ The project was developed with human direction and OpenAI Codex assistance in re
 For [Dependence Cost of Independent Updates in Masked Diffusion](https://openreview.net/forum?id=qB1qJv3woK), we checked the [public abstract](https://acceptodds.com/papers/iclr2027-46248) only. It reports an exact exponential mixture requirement for independent correlated pairs and an exact two-round sampler. We make no priority claim for these observations.
 
 * Original Python and Lean code, executable snippets, lakefile.toml and setup files use [MIT](LICENSE-MIT). Keep the license notice when redistributing copies or substantial portions.
-* Original paper and source text, figures, Markdown and compiled tables use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit *The cost of a shared choice in parallel sampling*, Parallel Choices contributors, [version 1.1](https://github.com/Myles-Li/parallel-sampling-shared-choices/tree/v1.1), with a link to the source where available and an indication of changes. The same grant applies to original rights in the run records and proof logs. No exclusive rights are claimed in facts.
+* Original paper and source text, figures, Markdown and compiled tables use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit *The cost of a shared choice in parallel sampling*, Parallel Choices contributors, [version 1.1](https://github.com/Myles-AI-Research/parallel-sampling-shared-choices/tree/v1.1), with a link to the source where available and an indication of changes. The same grant applies to original rights in the run records and proof logs. No exclusive rights are claimed in facts.
 * The local template helpers [build.py](build.py) and [check_pdf.py](check_pdf.py) and the LaTeX starter retain the template contributors' [MIT notice](STYLE-LICENSE). The [official JMLR style](https://github.com/JmlrOrg/jmlr-style-file/blob/f413f638b407af76074813f8f88a82a7a5a81e9d/jmlr2e.sty) is obtained separately and retains its upstream notices.
 * Dependencies, fonts, upstream papers and external texts retain their own terms. The chart embeds subsets of the Bitstream Vera fonts supplied with ReportLab. See [font notices](FONT-LICENSE). No corpus excerpts, weights or dependency distributions are bundled. The project MIT grant covers code only.
