@@ -1,5 +1,7 @@
 # The cost of a shared choice in parallel sampling
 
+[简体中文](README.zh.md)
+
 [Article](paper.pdf) · [LaTeX source](paper.tex) · [Rebuild](BUILD.md) · [Finite example](finite.py) · [Sampler](decision.py) · [Lean scope](FORMAL.md) · [Experiments](table.txt) · Version 1.1
 
 A decoder can choose a style once and use it everywhere. What happens when it faces thousands of separate nearby decisions instead? For a symmetric 32,768-sign Markov chain with adjacent correlation 1/2, a three-round decoder with one shared label per batch needs **more than 2<sup>127</sup> options** in at least one round at a whole-string forward KL budget of 0.1 nat. Give each neighboring anchor pair its own independent bit and three rounds suffice. A fourth round also works with independent sites.
